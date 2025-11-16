@@ -152,7 +152,7 @@ def generate_explanation(
     shap_b: Dict,
     user_choice: str,
     correct_answer: str,
-    model: str = "meta-llama/llama-3.3-8b-instruct:free"
+    model: str = "openai/gpt-oss-20b:free"
 ) -> str:
     """
     Generate natural language explanation using LLM.
